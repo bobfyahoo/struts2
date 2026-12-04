@@ -15,7 +15,7 @@ import com.google.common.collect.ImmutableSet;
 
 public class CorsFilter implements Filter {
 	private static final Set<String> ALLOWED_ORIGINS = ImmutableSet.of("http://localhost:4200",
-			"http://localhost:8080", "https://www.bobferrero.com", "https://www.oygavlt.com");
+			"http://localhost:8080", "https://www.bobferrero.com", "https://www.oygavult.com");
 
 	@Override
 	public void doFilter(ServletRequest req, ServletResponse res, FilterChain chain)
